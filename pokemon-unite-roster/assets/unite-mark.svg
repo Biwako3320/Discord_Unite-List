@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Unite board mark">
+  <defs>
+    <linearGradient id="blue" x1="28" x2="190" y1="33" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2f73ee"/>
+      <stop offset="1" stop-color="#163f8f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="71" x2="167" y1="48" y2="178" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe26a"/>
+      <stop offset="1" stop-color="#f6a51f"/>
+    </linearGradient>
+  </defs>
+  <circle cx="110" cy="110" r="96" fill="#fff" stroke="#d9e2ec" stroke-width="8"/>
+  <path d="M110 21c49.2 0 89 39.8 89 89H110V21Z" fill="url(#blue)"/>
+  <path d="M110 199c-49.2 0-89-39.8-89-89h89v89Z" fill="url(#gold)"/>
+  <path d="M110 21v89H21c0-49.2 39.8-89 89-89Z" fill="#f4f7fb"/>
+  <path d="M199 110c0 49.2-39.8 89-89 89v-89h89Z" fill="#f4f7fb"/>
+  <circle cx="110" cy="110" r="35" fill="#fff" stroke="#18202a" stroke-width="9"/>
+  <circle cx="110" cy="110" r="14" fill="#18202a"/>
+  <path d="M38 110h52M130 110h52" stroke="#18202a" stroke-width="9" stroke-linecap="round"/>
+</svg>

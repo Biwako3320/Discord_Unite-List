@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pokemon Unite Roster Board</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-copy">
+        <p class="eyebrow">ゆないとサークル / Pokemon Unite</p>
+        <h1>ユナイト持ちポケまとめ</h1>
+        <p class="lead">
+          プレイヤーごとの使用可能ポケモンと得意ティアを、検索とロール絞り込みでざっくり確認できます。
+        </p>
+      </div>
+      <div class="header-visual" aria-hidden="true">
+        <img src="./assets/unite-mark.svg" alt="" />
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section class="toolbar" aria-label="検索と絞り込み">
+        <label class="search-field">
+          <span>検索</span>
+          <input id="searchInput" type="search" placeholder="プレイヤー名・ポケモン名" autocomplete="off" />
+        </label>
+
+        <div class="filter-group" aria-label="ロールで絞り込み">
+          <button class="filter-button is-active" type="button" data-role="all">すべて</button>
+          <button class="filter-button" type="button" data-role="アタック">アタック</button>
+          <button class="filter-button" type="button" data-role="バランス">バランス</button>
+          <button class="filter-button" type="button" data-role="ディフェンス">ディフェンス</button>
+          <button class="filter-button" type="button" data-role="スピード">スピード</button>
+          <button class="filter-button" type="button" data-role="サポート">サポート</button>
+        </div>
+      </section>
+
+      <section class="summary-grid" aria-label="集計">
+        <div class="summary-panel">
+          <span class="summary-label">Players</span>
+          <strong id="playerCount">0</strong>
+        </div>
+        <div class="summary-panel">
+          <span class="summary-label">Pokemon</span>
+          <strong id="pokemonCount">0</strong>
+        </div>
+        <div class="summary-panel">
+          <span class="summary-label">Top Rank</span>
+          <strong id="topRank">-</strong>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <div>
+          <div class="section-heading">
+            <h2>プレイヤー一覧</h2>
+            <p id="resultLabel">表示中 0人</p>
+          </div>
+          <div id="playerList" class="player-list"></div>
+        </div>
+
+        <aside class="rank-panel" aria-label="ランク帯一覧">
+          <div class="section-heading">
+            <h2>ランク帯</h2>
+            <p>プレイヤー分布</p>
+          </div>
+          <div id="rankBoard" class="rank-board"></div>
+        </aside>
+      </section>
+    </main>
+
+    <template id="playerTemplate">
+      <article class="player-card">
+        <button class="player-toggle" type="button" aria-expanded="false">
+          <span class="player-main">
+            <span class="avatar"></span>
+            <span>
+              <span class="player-name"></span>
+              <span class="player-note"></span>
+            </span>
+          </span>
+          <span class="player-meta"></span>
+        </button>
+        <div class="player-detail">
+          <div class="tier-strip"></div>
+          <div class="pokemon-grid"></div>
+        </div>
+      </article>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
